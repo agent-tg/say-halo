@@ -3,6 +3,21 @@
     <channel>
         <title>Say Halo</title>
         <item>
+            <title>0.8.45</title>
+            <pubDate>Fri, 11 Dec 2026 10:52:35 -0600</pubDate>
+            <link>https://github.com/agent-tg/say-halo/releases/latest</link>
+            <sparkle:version>138</sparkle:version>
+            <sparkle:shortVersionString>0.8.45</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Say Halo 0.8.45
+
+- Say Halo now keeps its settings, transcripts, recordings, models and caches in one folder: Application Support/Say Halo. Your existing files move there on their own the first time you open this version. Parakeet models move too, so nothing downloads again.
+- New installs keep your newest 500 transcripts. You can still pick Unlimited in Settings.
+- Saved recordings now stay under 500 MB. When they go over, the oldest audio is deleted, but the transcript text stays.
+]]></description>
+            <enclosure url="https://github.com/agent-tg/say-halo/releases/download/v0.8.45/Say-Halo-0.8.45-build-138.zip" length="16344282" type="application/octet-stream" sparkle:edSignature="YyhFywihHKuTfqBzGXXoZEIyN6QlN5VL+G8IQwvAfQayvGOArMk4X41SRdnuQAgEqrgv7+UvpdxyD2pl1ZF/DA=="/>
+        </item>
+        <item>
             <title>0.8.44</title>
             <pubDate>Thu, 26 Nov 2026 06:19:42 -0600</pubDate>
             <link>https://github.com/agent-tg/say-halo/releases/latest</link>
@@ -141,20 +156,6 @@
 - Your shortcut key now keeps working while another app has secure keyboard entry on, such as a password field in your browser. Before, the key did nothing until you clicked out of that field.
 ]]></description>
             <enclosure url="https://github.com/agent-tg/say-halo/releases/download/v0.8.36/Say-Halo-0.8.36-build-129.zip" length="15999188" type="application/octet-stream" sparkle:edSignature="x7IHLNwG0p8e9RE6h0jytGmZQZgR3ObQ3vsuT5IJoI7110LIZV88PXM6taMnSeuUv2UbHNg+fJ/lFjEtmMuRDQ=="/>
-        </item>
-        <item>
-            <title>0.8.35</title>
-            <pubDate>Mon, 23 Nov 2026 16:44:08 -0600</pubDate>
-            <link>https://github.com/agent-tg/say-halo/releases/latest</link>
-            <sparkle:version>128</sparkle:version>
-            <sparkle:shortVersionString>0.8.35</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Say Halo 0.8.35
-
-- With "Tap to toggle recording" on, every press of your shortcut key now starts or stops recording, however long you hold it. Before, a press held a little too long was ignored, so the next press started a silent recording.
-- Holding the shortcut key no longer risks stopping and restarting a recording.
-]]></description>
-            <enclosure url="https://github.com/agent-tg/say-halo/releases/download/v0.8.35/Say-Halo-0.8.35-build-128.zip" length="15983761" type="application/octet-stream" sparkle:edSignature="mR/LqBJVxpuTJnGYIbkdHttxdlRpOFSiBxNFT9mkpsQfvhgGvRl8AFOu6MDjRVXSMV5mTWAPR2jZ2BV58w2SBw=="/>
         </item>
     </channel>
 </rss>
