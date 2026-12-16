@@ -3,6 +3,19 @@
     <channel>
         <title>Say Halo</title>
         <item>
+            <title>0.8.46</title>
+            <pubDate>Tue, 15 Dec 2026 22:01:02 -0600</pubDate>
+            <link>https://github.com/agent-tg/say-halo/releases/latest</link>
+            <sparkle:version>139</sparkle:version>
+            <sparkle:shortVersionString>0.8.46</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Say Halo 0.8.46
+
+- Fixed a crash that could happen when you connect headphones or switch microphones.
+]]></description>
+            <enclosure url="https://github.com/agent-tg/say-halo/releases/download/v0.8.46/Say-Halo-0.8.46-build-139.zip" length="16346142" type="application/octet-stream" sparkle:edSignature="yxTFh6AKAGHYfo4uv2uXp6BrxxHb0qA7kTDCLmgTlaUJ1X6hxo1kwqSv4dbBx5qNvfyvlz4MxoLWEJn8QS0NCg=="/>
+        </item>
+        <item>
             <title>0.8.45</title>
             <pubDate>Fri, 11 Dec 2026 10:52:35 -0600</pubDate>
             <link>https://github.com/agent-tg/say-halo/releases/latest</link>
@@ -143,19 +156,6 @@
 - Your shortcut key works in more situations, including before Accessibility is turned on.
 ]]></description>
             <enclosure url="https://github.com/agent-tg/say-halo/releases/download/v0.8.37/Say-Halo-0.8.37-build-130.zip" length="16008427" type="application/octet-stream" sparkle:edSignature="kPOmH/8bMqzMoRFb0vNVvOT2MRZGXpd7N1v0x5681OH0WsqxRCBynW3xLQuAIHlIJChvpYIPBNzlQujzVrovDw=="/>
-        </item>
-        <item>
-            <title>0.8.36</title>
-            <pubDate>Mon, 23 Nov 2026 17:18:23 -0600</pubDate>
-            <link>https://github.com/agent-tg/say-halo/releases/latest</link>
-            <sparkle:version>129</sparkle:version>
-            <sparkle:shortVersionString>0.8.36</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Say Halo 0.8.36
-
-- Your shortcut key now keeps working while another app has secure keyboard entry on, such as a password field in your browser. Before, the key did nothing until you clicked out of that field.
-]]></description>
-            <enclosure url="https://github.com/agent-tg/say-halo/releases/download/v0.8.36/Say-Halo-0.8.36-build-129.zip" length="15999188" type="application/octet-stream" sparkle:edSignature="x7IHLNwG0p8e9RE6h0jytGmZQZgR3ObQ3vsuT5IJoI7110LIZV88PXM6taMnSeuUv2UbHNg+fJ/lFjEtmMuRDQ=="/>
         </item>
     </channel>
 </rss>
