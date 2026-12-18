@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Get help with Say Halo for Mac and iPhone. Report a problem on GitHub Issues and find quick fixes for shortcuts, pasting, speech models, Photos and notes.">
+  <meta name="description" content="Get help with Say Halo for Mac and iPhone. Send us a private message and find quick fixes for shortcuts, pasting, speech models, Photos and notes.">
   <link rel="canonical" href="https://agent-tg.github.io/say-halo/support.html">
   <title>Support | Say Halo</title>
   <style>
@@ -24,7 +24,22 @@
     a[aria-current="page"] { color: #17283b; font-weight: 650; text-decoration: none; }
     kbd { font: inherit; font-size: .9em; font-weight: 600; background: #eef4fa; border: 1px solid #ccdbea; border-radius: 6px; padding: 1px 6px; white-space: nowrap; }
     .intro { font-size: 1.25rem; }
-    .button { display: inline-block; background: #12509a; color: white; border-radius: 10px; padding: 12px 22px; font-weight: 650; text-decoration: none; margin: 8px 0 16px; }
+    .button { display: inline-block; background: #12509a; color: white; border: 0; border-radius: 10px; padding: 12px 22px; font: inherit; font-weight: 650; text-decoration: none; margin: 8px 0 16px; cursor: pointer; }
+    .button:hover { background: #0e4380; }
+    .button:focus-visible { outline: 3px solid #17283b; outline-offset: 3px; }
+    .button:disabled { background: #6b7f94; cursor: progress; }
+    .field { margin: 0 0 20px; }
+    .field label { display: block; font-weight: 650; margin-bottom: 4px; }
+    .field .hint { display: block; font-size: .9rem; color: #425469; margin: 0 0 8px; }
+    .field input, .field select, .field textarea { display: block; width: 100%; font: inherit; color: inherit; background: white; border: 1px solid #6b7f94; border-radius: 10px; padding: 10px 12px; min-height: 48px; }
+    .field select { max-width: 280px; }
+    .field textarea { min-height: 180px; resize: vertical; line-height: 1.5; }
+    .field input:focus-visible, .field select:focus-visible, .field textarea:focus-visible { outline: 3px solid #12509a; outline-offset: 2px; border-color: #12509a; }
+    .field input:user-invalid, .field select:user-invalid, .field textarea:user-invalid { border-color: #b3261e; }
+    .hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+    .form-status { margin: 0 0 16px; font-weight: 600; }
+    .form-status:empty { display: none; }
+    .note { font-size: .9rem; color: #425469; border-top: 1px solid #ccdbea; padding-top: 16px; margin-top: 8px; }
     .detail { font-size: .9rem; color: #425469; }
     .toc { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 28px 0 40px; }
     section { padding: 28px; margin: 20px 0; border: 1px solid #ccdbea; border-radius: 16px; background: white; scroll-margin-top: 24px; }
@@ -60,16 +75,43 @@
 
     <section id="contact" aria-labelledby="contact-title">
       <h2 id="contact-title">Get help</h2>
-      <p>Open an issue on GitHub. We read every one and reply there.</p>
-      <a class="button" href="https://github.com/agent-tg/say-halo/issues">Report a problem on GitHub</a>
-      <p>Please include:</p>
-      <ul>
-        <li>Mac or iPhone</li>
-        <li>Your macOS or iOS version</li>
-        <li>Your Say Halo version</li>
-        <li>What happened, and what you expected to happen</li>
-      </ul>
-      <p class="detail">Issues on GitHub are public. Leave out personal details and private transcripts. A free GitHub account is needed to post.</p>
+      <p>Send us a private message. We’ll reply by email.</p>
+
+      <form id="support-form" class="support-form" method="post" action="https://agent-tg.vercel.app/api/say-halo-support/" accept-charset="UTF-8">
+        <div class="field">
+          <label for="support-email">Your email</label>
+          <span class="hint" id="support-email-hint">We use it only to reply to you.</span>
+          <input id="support-email" name="email" type="email" autocomplete="email" inputmode="email" spellcheck="false" required maxlength="254" aria-describedby="support-email-hint">
+        </div>
+
+        <div class="field">
+          <label for="support-platform">Which device is this about?</label>
+          <select id="support-platform" name="platform" required>
+            <option value="" selected disabled>Choose one</option>
+            <option value="Mac">Mac</option>
+            <option value="iPhone">iPhone</option>
+            <option value="Both">Both</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="support-message">What happened?</label>
+          <span class="hint" id="support-message-hint">Tell us what you did, what you expected and what happened instead. Your macOS or iOS version and Say Halo version help too. Up to 4,000 characters.</span>
+          <textarea id="support-message" name="message" required maxlength="4000" rows="7" aria-describedby="support-message-hint"></textarea>
+        </div>
+
+        <div class="hp" aria-hidden="true">
+          <label for="support-website">Leave this field empty</label>
+          <input id="support-website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <p id="support-form-status" class="form-status" role="status" aria-live="polite"></p>
+        <button class="button" type="submit">Send message</button>
+      </form>
+
+      <p class="note">Please don’t paste private transcripts or other personal details you don’t want to share. Your message goes only to the Say Halo team, never to a public page. See <a href="privacy.html#contact">how we handle support messages</a>.</p>
+      <p class="detail">Prefer to post in public? You can also <a href="https://github.com/agent-tg/say-halo/issues">open an issue on GitHub</a>. Issues there are public, and you need a free GitHub account.</p>
     </section>
 
     <section id="mac" aria-labelledby="mac-title">
@@ -137,5 +179,37 @@
     </nav>
     <p>Built on <a href="https://github.com/kitlangton/Hex">Hex</a> by Kit Langton, under the MIT license.</p>
   </footer>
+  <script>
+    const form = document.getElementById('support-form');
+    const statusLine = document.getElementById('support-form-status');
+    const submitButton = form.querySelector('button[type=submit]');
+    if (window.fetch && window.FormData && window.URLSearchParams && window.AbortSignal?.timeout) {
+      form.addEventListener('submit', async event => {
+        event.preventDefault();
+        if (submitButton.disabled) return;
+        const body = new URLSearchParams(new FormData(form));
+        submitButton.disabled = true;
+        statusLine.textContent = 'Sending…';
+        try {
+          const result = await fetch(form.action, {
+            method: 'POST', headers: { Accept: 'application/json' },
+            body, credentials: 'omit', referrerPolicy: 'strict-origin',
+            signal: AbortSignal.timeout(16000)
+          });
+          const response = await result.json();
+          if (result.ok && response.ok) {
+            if (body.toString() === new URLSearchParams(new FormData(form)).toString()) form.reset();
+            statusLine.textContent = 'Message sent. We’ll reply by email.';
+          } else {
+            statusLine.textContent = response.notice || 'Check each field and try again.';
+          }
+        } catch {
+          statusLine.textContent = 'We couldn’t confirm delivery. Your message is still here. Please try again.';
+        } finally {
+          submitButton.disabled = false;
+        }
+      });
+    }
+  </script>
 </body>
 </html>
