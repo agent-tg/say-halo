@@ -10,8 +10,12 @@
     :root { color-scheme: light; font: 18px/1.6 system-ui, sans-serif; color: #17283b; background: #f7fbff; }
     * { box-sizing: border-box; }
     body { margin: 0; }
-    main, footer { width: min(100% - 40px, 760px); margin: auto; }
-    main { padding: 52px 0 24px; }
+    header, main, footer { width: min(100% - 40px, 760px); margin: auto; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding: 20px 0 0; }
+    header .brand { font-weight: 700; color: #17283b; text-decoration: none; }
+    header nav { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 0; font-size: .95rem; }
+    a[aria-current="page"] { color: #17283b; font-weight: 650; text-decoration: none; }
+    main { padding: 40px 0 24px; }
     h1 { font-size: clamp(2.5rem, 9vw, 4rem); line-height: 1.1; margin: 12px 0; letter-spacing: -.04em; }
     h2 { font-size: 1.4rem; line-height: 1.3; margin: 0 0 16px; }
     p { margin: 0 0 16px; }
@@ -24,24 +28,34 @@
     section { padding: 28px; margin: 20px 0; border: 1px solid #ccdbea; border-radius: 16px; background: white; scroll-margin-top: 24px; }
     ol, ul { padding-left: 24px; margin-bottom: 0; }
     li { margin: 12px 0; }
-    footer { padding: 0 0 36px; font-size: .9rem; }
+    footer { padding: 8px 0 36px; font-size: .9rem; }
+    footer nav { margin: 0 0 12px; gap: 4px 20px; }
     .skip { position: absolute; top: -80px; left: 20px; background: white; padding: 8px; }
     .skip:focus { top: 8px; }
-    @media (max-width: 480px) { main { padding-top: 32px; } section { padding: 20px; } }
+    @media (max-width: 480px) { main { padding-top: 28px; } section { padding: 20px; } }
   </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="index.html">Say Halo</a>
+    <nav aria-label="Site">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
   <main id="main">
     <p>Dictation for Mac</p>
     <h1>Say Halo</h1>
     <p class="intro">Speak to write. Say Halo turns your voice into text on your Mac.</p>
-    <a class="download" href="https://github.com/agent-tg/say-halo/releases/download/v0.8.46/Say-Halo-0.8.46-build-139.zip">Download for Mac</a>
-    <p class="detail">Version 0.8.46 · macOS 14 or later · Apple silicon and Intel</p>
+    <a class="download" href="https://github.com/agent-tg/say-halo/releases/download/v0.8.47/Say-Halo-0.8.47-build-141.zip">Download for Mac</a>
+    <p class="detail">Version 0.8.47 · macOS 14 or later · Apple silicon and Intel</p>
     <nav aria-label="On this page">
       <a href="#install">Install</a>
       <a href="#setup">First dictation</a>
       <a href="#privacy">Privacy</a>
+      <a href="#help">Help</a>
       <a href="https://github.com/agent-tg/say-halo/releases">Release notes</a>
     </nav>
     <section id="install" aria-labelledby="install-title">
@@ -70,15 +84,22 @@
       <p>Speech-to-text runs on your Mac. By default, History saves the text and audio of your dictations on your Mac. You can turn History off in Settings.</p>
       <p>Inserting text uses your clipboard. The app you paste into handles that text under its own privacy rules.</p>
       <p>Speech model downloads and app updates use the internet. This page has no analytics, cookies, forms or third-party scripts.</p>
+      <p>Read the full <a href="privacy.html">Privacy Policy</a> for Mac and iPhone.</p>
     </section>
-    <section aria-labelledby="help-title">
-      <h2 id="help-title">If Say Halo will not open</h2>
-      <p>If macOS says it cannot verify the app is free of malware, stop and report the message, your macOS version and your Say Halo version to the person who gave you the app. Keep the download for diagnosis. Leave macOS security turned on.</p>
+    <section id="help" aria-labelledby="help-title">
+      <h2 id="help-title">Need help?</h2>
+      <p>Quick fixes for Mac and iPhone are on the <a href="support.html">Support</a> page. To report a problem, open an issue on <a href="https://github.com/agent-tg/say-halo/issues">GitHub Issues</a>.</p>
+      <p><strong>If Say Halo will not open:</strong> if macOS says it cannot verify the app is free of malware, stop. Report the message, your macOS version and your Say Halo version on <a href="https://github.com/agent-tg/say-halo/issues">GitHub Issues</a>. Keep the download for diagnosis. Leave macOS security turned on.</p>
       <p>Installed version 0.8.12 or earlier? Download the current app once. Later versions use Say Halo's automatic updater.</p>
     </section>
   </main>
   <footer>
-    <a href="https://github.com/agent-tg/say-halo">Downloads and support notes</a>
+    <nav aria-label="Footer">
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="https://github.com/agent-tg/say-halo/issues">Report a problem</a>
+      <a href="https://github.com/agent-tg/say-halo/releases">All downloads</a>
+    </nav>
     <p>Built on <a href="https://github.com/kitlangton/Hex">Hex</a> by Kit Langton, under the MIT license.</p>
   </footer>
 </body>
