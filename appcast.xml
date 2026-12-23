@@ -3,6 +3,21 @@
     <channel>
         <title>Say Halo</title>
         <item>
+            <title>0.8.50</title>
+            <pubDate>Wed, 23 Dec 2026 15:42:32 -0600</pubDate>
+            <link>https://github.com/agent-tg/say-halo/releases/latest</link>
+            <sparkle:version>144</sparkle:version>
+            <sparkle:shortVersionString>0.8.50</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Say Halo 0.8.50
+
+- The large on-screen recording card is gone. When the menu bar pill is visible, nothing extra appears.
+- A small pill at the top center shows the waveform and timer only when the menu bar is hidden, such as in full screen.
+- Choose when it appears in Settings → Recording → On-screen recording pill: When the menu bar is hidden, Always, or Never.
+]]></description>
+            <enclosure url="https://github.com/agent-tg/say-halo/releases/download/v0.8.50/Say-Halo-0.8.50-build-144.zip" length="16394958" type="application/octet-stream" sparkle:edSignature="vwYvNfO18l0Vx9OSlBgkZWEo6r7DY4IgARgIgQB5ZSE6ogB9o+vi5gHsGV34ykKuT0RYZ83M3AEfxkD6jq7dAA=="/>
+        </item>
+        <item>
             <title>0.8.49</title>
             <pubDate>Wed, 23 Dec 2026 03:37:07 -0600</pubDate>
             <link>https://github.com/agent-tg/say-halo/releases/latest</link>
@@ -141,23 +156,6 @@
 - Added an Acknowledgements page in Settings.
 ]]></description>
             <enclosure url="https://github.com/agent-tg/say-halo/releases/download/v0.8.41/Say-Halo-0.8.41-build-134.zip" length="16075871" type="application/octet-stream" sparkle:edSignature="qwB9mISvfF90fL7YoY7c1pStlR2XRgVytragMP4meyYw6BOPFy+ToCwpEKGmMYpCqxlqvu5ZQCIYaouwJKc7BA=="/>
-        </item>
-        <item>
-            <title>0.8.40</title>
-            <pubDate>Thu, 26 Nov 2026 00:10:14 -0600</pubDate>
-            <link>https://github.com/agent-tg/say-halo/releases/latest</link>
-            <sparkle:version>133</sparkle:version>
-            <sparkle:shortVersionString>0.8.40</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Say Halo 0.8.40
-
-- The settings window is simpler. The four pages are now Settings, Transcripts, Replace and Onboarding.
-- Settings shows everyday controls first. Fine-tuning is under Advanced.
-- Transcripts has Today, 7 days, 30 days and All, plus search.
-- Replace has search, sorting and examples for each formatting switch.
-- Onboarding shows every step without opening anything. Once you finish, it becomes a short health check.
-]]></description>
-            <enclosure url="https://github.com/agent-tg/say-halo/releases/download/v0.8.40/Say-Halo-0.8.40-build-133.zip" length="16029587" type="application/octet-stream" sparkle:edSignature="spIusXptutXEwkK59fmwMQPi9peJhEk4HHZZ2n7Xeonvrcy3A9FV2o9Cm9Ccm3EOZHW/jls2pc8Rd+F+a468BQ=="/>
         </item>
     </channel>
 </rss>
