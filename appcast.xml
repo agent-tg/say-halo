@@ -3,6 +3,19 @@
     <channel>
         <title>Say Halo</title>
         <item>
+            <title>0.8.48</title>
+            <pubDate>Wed, 23 Dec 2026 03:20:06 -0600</pubDate>
+            <link>https://github.com/agent-tg/say-halo/releases/latest</link>
+            <sparkle:version>142</sparkle:version>
+            <sparkle:shortVersionString>0.8.48</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Say Halo 0.8.48
+
+- Fixed a problem that could hide the recording waveform on MacBooks in full screen. The waveform now stays visible when you briefly reveal the menu bar in a full-screen app.
+]]></description>
+            <enclosure url="https://github.com/agent-tg/say-halo/releases/download/v0.8.48/Say-Halo-0.8.48-build-142.zip" length="16353418" type="application/octet-stream" sparkle:edSignature="NK75vU0Xkcs+nYJDr4ifDaPwSJGz4L1NzsZbkiDKPLeQPa97kHKftjwC10kYW/8A+oVACADD8HbDHSNa/MT3Ag=="/>
+        </item>
+        <item>
             <title>0.8.47</title>
             <pubDate>Wed, 23 Dec 2026 03:06:24 -0600</pubDate>
             <link>https://github.com/agent-tg/say-halo/releases/latest</link>
@@ -144,19 +157,6 @@
 - Copying your last transcript from the menu now shows a green "Copied" check, and the row lights up blue when you point at it.
 ]]></description>
             <enclosure url="https://github.com/agent-tg/say-halo/releases/download/v0.8.39/Say-Halo-0.8.39-build-132.zip" length="16022755" type="application/octet-stream" sparkle:edSignature="azC+pItBNYYLBGzSNmHC2eNF2gtEC55w4L4Mn1jfcCcIj9eB+sjV65so+2ysCGvZgjS8fg3BoWa5FvJ0zPx0Bw=="/>
-        </item>
-        <item>
-            <title>0.8.38</title>
-            <pubDate>Mon, 23 Nov 2026 18:48:41 -0600</pubDate>
-            <link>https://github.com/agent-tg/say-halo/releases/latest</link>
-            <sparkle:version>131</sparkle:version>
-            <sparkle:shortVersionString>0.8.38</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Say Halo 0.8.38
-
-- Say Halo no longer shows "No speech heard" after a dictation with no words. It only warns you when your microphone sent no sound at all.
-]]></description>
-            <enclosure url="https://github.com/agent-tg/say-halo/releases/download/v0.8.38/Say-Halo-0.8.38-build-131.zip" length="16008249" type="application/octet-stream" sparkle:edSignature="gChL+wjJYx121SQt4IlGI9KiLwL9cUEp6sWFVgInUNoyx+fWWFBjN16GttVtFil58NgEiqUDVWE5DQ+9b8PZDg=="/>
         </item>
     </channel>
 </rss>
