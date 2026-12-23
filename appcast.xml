@@ -3,6 +3,20 @@
     <channel>
         <title>Say Halo</title>
         <item>
+            <title>0.8.49</title>
+            <pubDate>Wed, 23 Dec 2026 03:37:07 -0600</pubDate>
+            <link>https://github.com/agent-tg/say-halo/releases/latest</link>
+            <sparkle:version>143</sparkle:version>
+            <sparkle:shortVersionString>0.8.49</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Say Halo 0.8.49
+
+- See the waveform and timer whenever you dictate, including when you switch in and out of full screen.
+- To hide the waveform, turn off Show waveform while recording in Settings → Recording. Your existing preference is preserved.
+]]></description>
+            <enclosure url="https://github.com/agent-tg/say-halo/releases/download/v0.8.49/Say-Halo-0.8.49-build-143.zip" length="16351934" type="application/octet-stream" sparkle:edSignature="PcSX2djD9ZhIPLA1XtzgN6NSj7i4pp6byXcHPMgzudfvvb73D3tdpEghuBJRAi29Fvm0c39XwksPRuK5fZjPCw=="/>
+        </item>
+        <item>
             <title>0.8.48</title>
             <pubDate>Wed, 23 Dec 2026 03:20:06 -0600</pubDate>
             <link>https://github.com/agent-tg/say-halo/releases/latest</link>
@@ -144,19 +158,6 @@
 - Onboarding shows every step without opening anything. Once you finish, it becomes a short health check.
 ]]></description>
             <enclosure url="https://github.com/agent-tg/say-halo/releases/download/v0.8.40/Say-Halo-0.8.40-build-133.zip" length="16029587" type="application/octet-stream" sparkle:edSignature="spIusXptutXEwkK59fmwMQPi9peJhEk4HHZZ2n7Xeonvrcy3A9FV2o9Cm9Ccm3EOZHW/jls2pc8Rd+F+a468BQ=="/>
-        </item>
-        <item>
-            <title>0.8.39</title>
-            <pubDate>Wed, 25 Nov 2026 23:19:25 -0600</pubDate>
-            <link>https://github.com/agent-tg/say-halo/releases/latest</link>
-            <sparkle:version>132</sparkle:version>
-            <sparkle:shortVersionString>0.8.39</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## Say Halo 0.8.39
-
-- Copying your last transcript from the menu now shows a green "Copied" check, and the row lights up blue when you point at it.
-]]></description>
-            <enclosure url="https://github.com/agent-tg/say-halo/releases/download/v0.8.39/Say-Halo-0.8.39-build-132.zip" length="16022755" type="application/octet-stream" sparkle:edSignature="azC+pItBNYYLBGzSNmHC2eNF2gtEC55w4L4Mn1jfcCcIj9eB+sjV65so+2ysCGvZgjS8fg3BoWa5FvJ0zPx0Bw=="/>
         </item>
     </channel>
 </rss>
